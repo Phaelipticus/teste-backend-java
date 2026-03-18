@@ -1,0 +1,91 @@
+{
+	"info": {
+		"_postman_id": "d7e3c99b-0165-4c63-bf08-37b1fed6562c",
+		"name": "book-service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "29331814"
+	},
+	"item": [
+		{
+			"name": "localhost:8080/book-service/new-book",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Java For Masters for delete\",\r\n    \"price\": 97.49\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "localhost:8080/book-service/new-book"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8080/book-service/find-all",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "localhost:8080/book-service/find-all"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8080/book-service/find-by-id/6",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "localhost:8080/book-service/find-by-id/6"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8080/book-service/update",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 202,\r\n    \"name\":\"Java For Masters for delete\",\r\n    \"price\": 97.04\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "localhost:8080/book-service/update"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8080/book-service/delete/152",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": "localhost:8080/book-service/delete/152"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8080/book-service/BRL",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 102,\r\n    \"name\": \"Java Fundamentals\",\r\n    \"price\": 50.0\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "localhost:8080/book-service/book-details/BRL"
+			},
+			"response": []
+		}
+	]
+}

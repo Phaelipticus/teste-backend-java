@@ -1,0 +1,91 @@
+{
+	"info": {
+		"_postman_id": "54a6a77a-c03f-40e6-ad56-dd2a04c764aa",
+		"name": "exchange-service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "29331814"
+	},
+	"item": [
+		{
+			"name": "localhost:8081/exchange-service/new-currency",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"label\": \"XXX\",\r\n    \"value\": 1.2,\r\n    \"tax\": 0.1\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "localhost:8081/exchange-service/new-currency"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8081/exchange-service/find-all",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "localhost:8081/exchange-service/find-all"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8081/exchange-service/convert/USD/BRL",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"price\": 10\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "localhost:8081/exchange-service/convert/USD/BRL"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8081/exchange-service/delete/52",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": "localhost:8081/exchange-service/delete/52"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8081/exchange-service/update",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 2,\r\n    \"label\": \"CAD\",\r\n    \"value\": 1.21,\r\n    \"tax\": 0.1\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "localhost:8081/exchange-service/update"
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8081/exchange-service/find-by-currency-label/CAD",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "localhost:8081/exchange-service/find-by-currency-label/CAD"
+			},
+			"response": []
+		}
+	]
+}
